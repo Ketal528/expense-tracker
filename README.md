@@ -32,5 +32,3 @@ This app helps users manage money by tracking **Given** and **Received** amounts
 👉 https://Ketal528.github.io/expense-tracker
 
 ---
-
-## 📷 Screenshots
